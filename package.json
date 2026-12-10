@@ -3,30 +3,20 @@
   "version": "0.1.0",
   "private": true,
   "dependencies": {
-    "@testing-library/jest-dom": "^5.17.0",
-    "@testing-library/react": "^13.4.0",
-    "@testing-library/user-event": "^13.5.0",
     "axios": "^1.6.7",
     "firebase": "^13.5.0",
     "react": "^18.2.0",
     "react-bootstrap": "^2.10.1",
     "react-dom": "^18.2.0",
     "react-router-dom": "^7.18.7",
-    "react-scripts": "^5.0.1",
     "recharts": "^2.12.6",
     "web-vitals": "^2.1.4"
   },
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
-    "test": "react-scripts test",
-    "eject": "react-scripts eject"
-  },
-  "eslintConfig": {
-    "extends": [
-      "react-app",
-      "react-app/jest"
-    ]
+    "start": "vite",
+    "build": "vite build",
+    "dev": "vite",
+    "preview": "vite preview"
   },
   "browserslist": {
     "production": [
@@ -41,14 +31,8 @@
     ]
   },
   "devDependencies": {
-    "@eslint/js": "^9.2.0",
-    "eslint": "^8.57.0",
-    "eslint-plugin-react": "^7.34.1",
-    "globals": "^15.1.0"
-  },
-  "overrides": {
-    "sockjs": {
-      "websocket-driver": "0.8.3"
-    }
+    "@vitejs/plugin-react": "6.3.1",
+    "autoprefixer": "10.7.1",
+    "vite": "8.4.2"
   }
 }
