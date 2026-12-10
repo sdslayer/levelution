@@ -7,11 +7,11 @@
     "@testing-library/react": "^13.4.0",
     "@testing-library/user-event": "^13.5.0",
     "axios": "^1.6.7",
-    "firebase": "^10.5.2",
+    "firebase": "^13.5.0",
     "react": "^18.2.0",
     "react-bootstrap": "^2.10.1",
     "react-dom": "^18.2.0",
-    "react-router-dom": "^6.16.0",
+    "react-router-dom": "^7.18.7",
     "react-scripts": "^5.0.1",
     "recharts": "^2.12.6",
     "web-vitals": "^2.1.4"
@@ -45,5 +45,10 @@
     "eslint": "^8.57.0",
     "eslint-plugin-react": "^7.34.1",
     "globals": "^15.1.0"
+  },
+  "overrides": {
+    "sockjs": {
+      "websocket-driver": "0.8.3"
+    }
   }
 }

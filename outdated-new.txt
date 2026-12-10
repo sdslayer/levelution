@@ -1,0 +1,11 @@
+Package                      Current   Wanted   Latest  Location                                  Depended by
+@eslint/js                    9.39.5   9.39.5   10.0.1  node_modules/@eslint/js                   levelution
+@testing-library/jest-dom     5.17.0   5.17.0    8.0.0  node_modules/@testing-library/jest-dom    levelution
+@testing-library/react        13.4.0   13.4.0   16.3.3  node_modules/@testing-library/react       levelution
+@testing-library/user-event   13.5.0   13.5.0  14.6.15  node_modules/@testing-library/user-event  levelution
+eslint                        8.57.1   8.57.1  10.16.0  node_modules/eslint                       levelution
+globals                      15.15.0  15.15.0  17.15.0  node_modules/globals                      levelution
+react                         18.3.1   18.3.1   19.3.1  node_modules/react                        levelution
+react-dom                     18.3.1   18.3.1   19.3.1  node_modules/react-dom                    levelution
+recharts                      2.15.4   2.15.4   3.11.3  node_modules/recharts                     levelution
+web-vitals                     2.1.4    2.1.4    6.2.3  node_modules/web-vitals                   levelution
